@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </radialGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="512" height="512" rx="128" fill="url(#bg)" stroke="#27272a" stroke-width="8" />
+  <!-- Focus Rings inner/outer -->
+  <circle cx="256" cy="256" r="140" fill="none" stroke="url(#ring)" stroke-width="12" stroke-dasharray="24 12" />
+  <circle cx="256" cy="256" r="80" fill="none" stroke="url(#ring)" stroke-width="16" />
+  <circle cx="256" cy="256" r="28" fill="#10b981" />
+  <!-- Spatial Arrow indicators -->
+  <polygon points="256,35 236,65 276,65" fill="#3b82f6" />
+  <polygon points="256,477 236,447 276,447" fill="#3b82f6" />
+  <polygon points="35,256 65,236 65,276" fill="#3b82f6" />
+  <polygon points="477,256 447,236 447,276" fill="#3b82f6" />
+</svg>

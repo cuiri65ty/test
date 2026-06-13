@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Animations and custom TV patterns */
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.4), 0 0 2px rgba(212, 175, 55, 0.2);
+    transform: scale(1.04);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(255, 215, 0, 0.7), 0 0 12px rgba(212, 175, 55, 0.4);
+    transform: scale(1.06);
+  }
+}
+
+.focus-glow-gold {
+  animation: glow-pulse 1.8s infinite alternate ease-in-out;
+  border: 5px solid #FFD700 !important;
+  background-color: rgba(255, 255, 255, 0.08) !important;
+  z-index: 20;
+}
+
+@keyframes glow-pulse-warm {
+  0%, 100% {
+    box-shadow: 0 0 12px rgba(254, 243, 199, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 24px rgba(251, 191, 36, 0.5);
+  }
+}
+
+.focus-glow-warm {
+  animation: glow-pulse-warm 2s infinite alternate ease-in-out;
+  border: 3px solid #f59e0b !important;
+  background-color: rgba(245, 158, 11, 0.05) !important;
+}
+
+/* Hide default cursor globally when tv-mode custom tracking is active */
+.hide-native-cursor {
+  cursor: none !important;
+}
+.hide-native-cursor * {
+  cursor: none !important;
+}
+
+/* Base style resets */
+body {
+  font-family: var(--font-sans);
+  background-color: #09090b;
+  overflow: hidden;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TV PWA Focus Test",
+  "description": "A PWA designed for testing smart TV remote navigation with customized spatial focus and custom key event tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
